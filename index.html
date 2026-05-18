@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+
+<html class="light" lang="id">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>CREATIVE_PORTFOLIO | Portfolio</title>
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;600;700;800&amp;family=Inter:wght@400;600;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    "colors": {
+                        "surface-tint": "#004ee7",
+                        "on-secondary-container": "#636262",
+                        "on-tertiary": "#ffffff",
+                        "tertiary-fixed-dim": "#d6c786",
+                        "surface-container": "#ededfa",
+                        "background": "#faf8ff",
+                        "inverse-primary": "#b6c4ff",
+                        "tertiary-container": "#baab6d",
+                        "on-secondary-fixed-variant": "#474746",
+                        "on-secondary": "#ffffff",
+                        "on-tertiary-fixed": "#211b00",
+                        "error-container": "#ffdad6",
+                        "on-tertiary-fixed-variant": "#514713",
+                        "on-background": "#191b25",
+                        "primary-fixed-dim": "#b6c4ff",
+                        "surface-container-highest": "#e1e1ef",
+                        "secondary": "#5f5e5e",
+                        "inverse-surface": "#2e303a",
+                        "on-secondary-fixed": "#1c1b1b",
+                        "secondary-container": "#e2dfde",
+                        "surface-variant": "#e1e1ef",
+                        "surface-bright": "#faf8ff",
+                        "on-error-container": "#93000a",
+                        "on-primary-container": "#e5e8ff",
+                        "on-error": "#ffffff",
+                        "surface-container-low": "#f3f2ff",
+                        "primary-fixed": "#dce1ff",
+                        "surface": "#faf8ff",
+                        "on-surface": "#191b25",
+                        "surface-dim": "#d9d9e6",
+                        "surface-container-lowest": "#ffffff",
+                        "on-primary-fixed": "#001550",
+                        "secondary-fixed-dim": "#c8c6c5",
+                        "on-primary-fixed-variant": "#003ab2",
+                        "error": "#ba1a1a",
+                        "outline": "#737688",
+                        "primary-container": "#0057ff",
+                        "outline-variant": "#c3c5d9",
+                        "surface-container-high": "#e7e7f5",
+                        "inverse-on-surface": "#f0f0fd",
+                        "tertiary-fixed": "#f3e3a0",
+                        "on-primary": "#ffffff",
+                        "tertiary": "#6a5e29",
+                        "on-surface-variant": "#434656",
+                        "secondary-fixed": "#e5e2e1",
+                        "primary": "#0043c8",
+                        "on-tertiary-container": "#493f0b"
+                    },
+                    "borderRadius": {
+                        "DEFAULT": "0.125rem",
+                        "lg": "0.25rem",
+                        "xl": "0.5rem",
+                        "full": "100px"
+                    },
+                    "spacing": {
+                        "gutter": "24px",
+                        "container-max": "1440px",
+                        "unit": "4px",
+                        "margin-mobile": "16px",
+                        "margin-desktop": "40px"
+                    },
+                    "fontFamily": {
+                        "h2": ["Plus Jakarta Sans"],
+                        "metadata": ["Inter"],
+                        "button-label": ["Inter"],
+                        "body-secondary": ["Inter"],
+                        "h1": ["Plus Jakarta Sans"],
+                        "body-strong": ["Inter"]
+                    },
+                    "fontSize": {
+                        "h2": ["20px", {
+                            "lineHeight": "24px",
+                            "letterSpacing": "-0.02em",
+                            "fontWeight": "700"
+                        }],
+                        "metadata": ["12px", {
+                            "lineHeight": "15.6px",
+                            "letterSpacing": "0.01em",
+                            "fontWeight": "400"
+                        }],
+                        "button-label": ["14px", {
+                            "lineHeight": "14px",
+                            "fontWeight": "600"
+                        }],
+                        "body-secondary": ["15px", {
+                            "lineHeight": "19.5px",
+                            "fontWeight": "600"
+                        }],
+                        "h1": ["16px", {
+                            "lineHeight": "20.8px",
+                            "letterSpacing": "-0.01em",
+                            "fontWeight": "700"
+                        }],
+                        "body-strong": ["15px", {
+                            "lineHeight": "19.5px",
+                            "fontWeight": "900"
+                        }]
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+        }
+        
+        .hero-gradient {
+            background: linear-gradient(135deg, #2E1B47 0%, #1E1447 100%);
+        }
+        /* Custom scrollbar for horizontal tabs */
+        
+        .hide-scrollbar::-webkit-scrollbar {
+            display: none;
+        }
+        
+        .hide-scrollbar {
+            -ms-overflow-style: none;
+            scrollbar-width: none;
+        }
+    </style>
+    <style>
+        body {
+            min-height: max(884px, 100dvh);
+        }
+    </style>
+</head>
+
+<body class="bg-surface font-metadata text-on-surface">
+    <!-- TopAppBar -->
+    <header class="fixed top-0 left-0 w-full z-50 h-16 bg-surface-container-lowest border-b border-outline-variant flex items-center px-margin-mobile md:px-margin-desktop justify-between max-w-container-max mx-auto">
+        <div class="flex items-center gap-3">
+            <span class="material-symbols-outlined text-primary" data-icon="grid_view">grid_view</span>
+            <span class="text-h1 font-h1 font-bold text-on-surface">CREATIVE_PORTFOLIO</span>
+        </div>
+        <nav class="hidden md:flex items-center gap-gutter">
+            <a class="text-metadata font-metadata text-primary border-b-2 border-primary py-1" href="#">Work</a>
+            <a class="text-metadata font-metadata text-on-surface-variant hover:text-primary transition-colors" href="#">Process</a>
+            <a class="text-metadata font-metadata text-on-surface-variant hover:text-primary transition-colors" href="#">About</a>
+            <a class="text-metadata font-metadata text-on-surface-variant hover:text-primary transition-colors" href="#">Connect</a>
+        </nav>
+        <button class="md:hidden w-10 h-10 flex items-center justify-center">
+<span class="material-symbols-outlined" data-icon="menu">menu</span>
+</button>
+        <div class="hidden md:block">
+            <button class="text-metadata font-metadata text-primary font-bold hover:opacity-80 transition-opacity">Contact</button>
+        </div>
+    </header>
+    <main class="pt-16">
+        <!-- Hero Section -->
+        <section class="hero-gradient min-h-[480px] flex flex-col justify-center px-margin-mobile md:px-margin-desktop text-center md:text-left relative overflow-hidden">
+            <div class="max-w-container-max mx-auto w-full z-10">
+                <h1 class="text-[42px] md:text-[64px] font-h1 font-extrabold leading-[1.1] text-[#FFEEAA] mb-6 tracking-tight">
+                    Desain yang Berbicara
+                </h1>
+                <p class="text-on-primary text-lg md:text-xl font-metadata max-w-[600px] opacity-90 mb-8">
+                    Kami membangun identitas visual yang tak terlupakan melalui pendekatan kreatif yang berani dan teknis yang presisi.
+                </p>
+                <div class="flex flex-col md:flex-row gap-4 items-center md:items-start">
+                    <button class="bg-primary-container text-on-primary px-8 py-4 rounded-full font-button-label text-button-label hover:opacity-90 transition-all shadow-lg min-w-[160px] min-h-[40px]">
+                        Lihat Proyek
+                    </button>
+                    <button class="border border-white/30 text-white px-8 py-4 rounded-full font-button-label text-button-label hover:bg-white/10 transition-all min-w-[160px] min-h-[40px]">
+                        Tentang Kami
+                    </button>
+                </div>
+            </div>
+            <!-- Decorative Element -->
+            <div class="absolute right-[-10%] top-1/2 -translate-y-1/2 w-[400px] h-[400px] bg-primary opacity-20 blur-[100px] rounded-full"></div>
+        </section>
+        <!-- Project Filter -->
+        <section class="py-gutter bg-surface">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop overflow-x-auto hide-scrollbar flex items-center gap-3">
+                <button class="min-h-[40px] px-6 rounded-full bg-primary-container text-on-primary font-button-label text-button-label whitespace-nowrap">Semua</button>
+                <button class="min-h-[40px] px-6 rounded-full bg-secondary-container text-on-secondary-container font-button-label text-button-label whitespace-nowrap hover:bg-outline-variant transition-colors">Desain Grafis</button>
+                <button class="min-h-[40px] px-6 rounded-full bg-secondary-container text-on-secondary-container font-button-label text-button-label whitespace-nowrap hover:bg-outline-variant transition-colors">UI/UX</button>
+                <button class="min-h-[40px] px-6 rounded-full bg-secondary-container text-on-secondary-container font-button-label text-button-label whitespace-nowrap hover:bg-outline-variant transition-colors">Ilustrasi</button>
+                <button class="min-h-[40px] px-6 rounded-full bg-secondary-container text-on-secondary-container font-button-label text-button-label whitespace-nowrap hover:bg-outline-variant transition-colors">Branding</button>
+            </div>
+        </section>
+        <!-- Project Grid -->
+        <section class="pb-20">
+            <div class="max-w-container-max mx-auto px-margin-mobile md:px-margin-desktop grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-gutter">
+                <!-- Project Card 1 -->
+                <div class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="UI Design Concept" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A clean and sophisticated UI design layout for a high-end luxury mobile application. The interface features a minimalist aesthetic with elegant serif typography and a balanced use of white space. Soft studio lighting reflects off a sleek smartphone screen, showcasing vibrant blue accents on a pristine white background. The mood is professional, modern, and technically refined."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCIfHT6nPPngWKfINpxHgz7L2Zbz96SGUHY5fsf5ovfrAJ3k5vxXXG0bRRUD4l6_hWYl63TTPEvz3Xg4fGyvFKVVvQJjDLg2-4XzEydJ8MbFOZJyJ2yLywBpcgS9dA_pLie0tnSHBKYHE8DT_03srty9K4YZ4G2Tgim76NGSDSuueyHzTe9T_JHMYoAFkApTni6kwu_1vbL0xlf5V37zxfVFptAYx2oMHEnqfBw5fLJv61HytrJ_zuR1wzipSKQ-0LSC85x8X5Qduw9"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <div class="flex justify-between items-start mb-2">
+                            <h2 class="font-h2 text-h2 text-on-surface">Neo-Banking Redesign</h2>
+                            <span class="bg-[#FFEEAA] text-on-surface text-[10px] px-2 py-0.5 rounded-lg font-bold uppercase tracking-wider">New</span>
+                        </div>
+                        <p class="font-metadata text-metadata text-on-surface-variant mb-4">UI/UX • FinTech • 2024</p>
+                        <div class="flex items-center gap-2 text-primary font-bold text-metadata uppercase tracking-widest">
+                            Detail Project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 2 -->
+                <div class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Branding Identity" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A comprehensive corporate branding identity set displayed on a minimalist grey surface. The set includes a professional business card, a letterhead, and a sleek modern logo in deep navy blue and vibrant yellow. High-contrast lighting creates crisp shadows, emphasizing the premium paper texture and precise design craftsmanship. The overall aesthetic is corporate, modern, and high-impact."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCFJfAf42akZFwb2GPNFEJW9YRcqA0cExu87PNUDzgZMkt3DdbsDtOMgaPAsiyU-Kubyi333uxI0sbu7QMQY6_ZTVIYEBIOLORPf9BKyTrnkPfhwxZIjxVYsOBlpu9Ie6va-kjhnL89QRwXRpRYo_U_VzkJr6axoD0D6gpo-zJll5XtlUixbKhzzZTN0-SWn2IbYqKs1Rl1wYMkNWBoKS4ChIo923l148N6PJFKdOnpWK1vi5rUiwIe8OutdB6FT69D5AYKy3R5bhP6"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h2 class="font-h2 text-h2 text-on-surface">Lumina Studio Identity</h2>
+                        <p class="font-metadata text-metadata text-on-surface-variant mb-4">Branding • Creative Agency</p>
+                        <div class="flex items-center gap-2 text-primary font-bold text-metadata uppercase tracking-widest">
+                            Detail Project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+                <!-- Project Card 3 -->
+                <div class="group bg-surface-container-lowest border border-outline-variant rounded-xl overflow-hidden hover:shadow-xl transition-all duration-300 cursor-pointer">
+                    <div class="aspect-[4/3] overflow-hidden">
+                        <img alt="Abstract Illustration" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" data-alt="A dynamic digital illustration featuring fluid abstract shapes in a palette of electric blue, deep violet, and shimmering gold. The composition is asymmetrical and energetic, suggesting technical precision and creative freedom. Soft global illumination creates a smooth depth across the forms, set against a dark, minimalist background that makes the colors pop. The mood is futuristic and artistically sophisticated."
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuATVKcmlSBSpa88GnGDxZRHuoAAa9iQ_T_3De9trQQgIBVnjyKtoBHKQXOXxvMbqb36hX9yljcYrMzUN9lJuh7JXlneDRZXN8ubWNeJpyDtwJgLlc5ZU4iqMWmvitaZA96_Og8Hd0DpbQvZVzz0k0dAn7Lcw1x4hNr1P7JVYQ3m7ry5sCZOw6xvXeXJrsp8U9xIJASWpCj20yDw481dTmlCRhSwaXBgxEB6kiXub4OBZOB7yCUJmqHBYPtyvFeKdIyJs3_QIuAEjh1f"
+                        />
+                    </div>
+                    <div class="p-6">
+                        <h2 class="font-h2 text-h2 text-on-surface">Digital Abstracta</h2>
+                        <p class="font-metadata text-metadata text-on-surface-variant mb-4">Ilustrasi • Art Direction</p>
+                        <div class="flex items-center gap-2 text-primary font-bold text-metadata uppercase tracking-widest">
+                            Detail Project <span class="material-symbols-outlined text-sm" data-icon="arrow_forward">arrow_forward</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <!-- Contact Form -->
+        <section class="bg-surface-container-low py-20 px-margin-mobile md:px-margin-desktop">
+            <div class="max-w-[800px] mx-auto">
+                <div class="text-center mb-12">
+                    <h2 class="text-h2 font-h2 mb-4 text-3xl">Mari Berkolaborasi</h2>
+                    <p class="text-on-surface-variant font-metadata">Siap untuk mewujudkan ide Anda? Hubungi kami hari ini.</p>
+                </div>
+                <form class="space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div class="space-y-2">
+                            <label class="text-metadata font-bold uppercase tracking-widest text-on-surface-variant">Nama Lengkap</label>
+                            <input class="w-full h-10 px-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none text-body-secondary" placeholder="John Doe" type="text" />
+                        </div>
+                        <div class="space-y-2">
+                            <label class="text-metadata font-bold uppercase tracking-widest text-on-surface-variant">Email</label>
+                            <input class="w-full h-10 px-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none text-body-secondary" placeholder="john@example.com" type="email" />
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <label class="text-metadata font-bold uppercase tracking-widest text-on-surface-variant">Pesan</label>
+                        <textarea class="w-full p-4 bg-surface-container-lowest border border-outline-variant rounded-xl focus:border-primary focus:ring-2 focus:ring-primary/20 transition-all outline-none text-body-secondary resize-none" placeholder="Ceritakan tentang proyek Anda..."
+                            rows="4"></textarea>
+                    </div>
+                    <!-- Form Error Example (Hidden by default) -->
+                    <div class="hidden flex items-center gap-2 text-error text-metadata font-bold bg-error-container p-3 rounded-lg border border-error">
+                        <span class="material-symbols-outlined text-sm" data-icon="error">error</span> Mohon lengkapi semua field yang diperlukan.
+                    </div>
+                    <div class="flex justify-center">
+                        <button class="bg-primary-container text-on-primary px-12 py-4 rounded-full font-button-label text-button-label shadow-lg hover:shadow-primary-container/20 transition-all min-w-[200px]" type="submit">
+                            Kirim Pesan
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </section>
+    </main>
+    <!-- Footer -->
+    <footer class="bg-surface-container-lowest border-t border-outline-variant">
+        <div class="max-w-container-max mx-auto py-12 px-margin-mobile md:px-margin-desktop flex flex-col md:flex-row justify-between items-center gap-8">
+            <div class="flex flex-col items-center md:items-start gap-4">
+                <span class="font-h2 text-h2 font-bold text-on-surface">CREATIVE_PORTFOLIO</span>
+                <p class="text-metadata text-on-secondary-container max-w-[300px] text-center md:text-left">
+                    © 2024 Creative Portfolio. Built with Precision. Minimalist design for maximum impact.
+                </p>
+            </div>
+            <div class="flex flex-wrap justify-center gap-gutter">
+                <a class="text-metadata text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">Work</a>
+                <a class="text-metadata text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">Process</a>
+                <a class="text-metadata text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">About</a>
+                <a class="text-metadata text-on-secondary-fixed-variant hover:text-primary transition-colors" href="#">Connect</a>
+            </div>
+            <div class="flex gap-4">
+                <button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="share">share</span>
+</button>
+                <button class="w-10 h-10 rounded-full border border-outline-variant flex items-center justify-center hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined text-[20px]" data-icon="mail">mail</span>
+</button>
+            </div>
+        </div>
+    </footer>
+    <!-- Fixed Bottom Bar for Mobile Only -->
+    <nav class="md:hidden fixed bottom-0 left-0 w-full bg-surface-container-lowest border-t border-outline-variant h-16 flex items-center justify-around px-4 z-50">
+        <button class="flex flex-col items-center gap-1 text-primary">
+<span class="material-symbols-outlined" data-icon="home" style="font-variation-settings: 'FILL' 1;">home</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Home</span>
+</button>
+        <button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined" data-icon="work">work</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Works</span>
+</button>
+        <button class="flex flex-col items-center gap-1 text-on-surface-variant opacity-60">
+<span class="material-symbols-outlined" data-icon="chat">chat</span>
+<span class="text-[10px] font-bold uppercase tracking-widest">Contact</span>
+</button>
+    </nav>
+</body>
+
+</html>
